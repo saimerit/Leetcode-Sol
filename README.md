@@ -53,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0322-coin-change](https://github.com/saimerit/Leetcode-Sol/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/saimerit/Leetcode-Sol/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/saimerit/Leetcode-Sol/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0427-construct-quad-tree](https://github.com/saimerit/Leetcode-Sol/tree/main/0427-construct-quad-tree/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/saimerit/Leetcode-Sol/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/saimerit/Leetcode-Sol/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0486-predict-the-winner](https://github.com/saimerit/Leetcode-Sol/tree/main/0486-predict-the-winner/) | Medium |
@@ -346,6 +347,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0221-maximal-square](https://github.com/saimerit/Leetcode-Sol/tree/main/0221-maximal-square/) | Medium |
 | [0289-game-of-life](https://github.com/saimerit/Leetcode-Sol/tree/main/0289-game-of-life/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/saimerit/Leetcode-Sol/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0427-construct-quad-tree](https://github.com/saimerit/Leetcode-Sol/tree/main/0427-construct-quad-tree/) | Medium |
 | [0835-image-overlap](https://github.com/saimerit/Leetcode-Sol/tree/main/0835-image-overlap/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/saimerit/Leetcode-Sol/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/saimerit/Leetcode-Sol/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -431,6 +433,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/saimerit/Leetcode-Sol/tree/main/0169-majority-element/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/saimerit/Leetcode-Sol/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/saimerit/Leetcode-Sol/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0427-construct-quad-tree](https://github.com/saimerit/Leetcode-Sol/tree/main/0427-construct-quad-tree/) | Medium |
 | [0912-sort-an-array](https://github.com/saimerit/Leetcode-Sol/tree/main/0912-sort-an-array/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/saimerit/Leetcode-Sol/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/saimerit/Leetcode-Sol/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -871,6 +874,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/saimerit/Leetcode-Sol/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/saimerit/Leetcode-Sol/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/saimerit/Leetcode-Sol/tree/main/0404-sum-of-left-leaves/) | Easy |
+| [0427-construct-quad-tree](https://github.com/saimerit/Leetcode-Sol/tree/main/0427-construct-quad-tree/) | Medium |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/saimerit/Leetcode-Sol/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/saimerit/Leetcode-Sol/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0513-find-bottom-left-tree-value](https://github.com/saimerit/Leetcode-Sol/tree/main/0513-find-bottom-left-tree-value/) | Medium |
