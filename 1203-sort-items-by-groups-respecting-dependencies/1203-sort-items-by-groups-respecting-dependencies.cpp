@@ -36,9 +36,7 @@ public:
         vector<vector<int>> orderedGroup(m);
         for(int item : itemOrder) orderedGroup[group[item]].push_back(item);
         vector<int> res;
-        for(int group : groupOrder){
-            for(int item : orderedGroup[group]) res.push_back(item);
-        }
+        for(int group : groupOrder) for(int item : orderedGroup[group]) res.push_back(item);
         return res;
     }
 };
