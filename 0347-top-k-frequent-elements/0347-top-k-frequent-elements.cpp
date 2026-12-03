@@ -10,7 +10,6 @@ public:
         }
 
         vector<int> res;
-        // res.reserve(k);
         while (k--) {
             res.push_back(pq.top().second);
             pq.pop();
