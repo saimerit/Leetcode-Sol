@@ -10,8 +10,7 @@ public:
 
         int res = 0;
         for (int i = 1; i < n - 1; ++i) {
-            char prev = hamsters[i - 1], curr = hamsters[i], next = hamsters[i + 1];
-            if (curr == '.' && prev == 'H' && next == 'H') {
+            if (hamsters[i] == '.' && hamsters[i - 1] == 'H' && hamsters[i + 1] == 'H') {
                 res += 1;
                 hamsters[i - 1] = '.';
                 hamsters[i + 1] = '.';
