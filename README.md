@@ -115,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2140-solving-questions-with-brainpower](https://github.com/saimerit/Leetcode-Sol/tree/main/2140-solving-questions-with-brainpower/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/saimerit/Leetcode-Sol/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/saimerit/Leetcode-Sol/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/saimerit/Leetcode-Sol/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/saimerit/Leetcode-Sol/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/saimerit/Leetcode-Sol/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/saimerit/Leetcode-Sol/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -390,6 +391,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1992-find-all-groups-of-farmland](https://github.com/saimerit/Leetcode-Sol/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/saimerit/Leetcode-Sol/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/saimerit/Leetcode-Sol/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/saimerit/Leetcode-Sol/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/saimerit/Leetcode-Sol/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/saimerit/Leetcode-Sol/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/saimerit/Leetcode-Sol/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -588,6 +590,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1319-number-of-operations-to-make-network-connected](https://github.com/saimerit/Leetcode-Sol/tree/main/1319-number-of-operations-to-make-network-connected/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/saimerit/Leetcode-Sol/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/saimerit/Leetcode-Sol/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/saimerit/Leetcode-Sol/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/saimerit/Leetcode-Sol/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/saimerit/Leetcode-Sol/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/saimerit/Leetcode-Sol/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -616,6 +619,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2050-parallel-courses-iii](https://github.com/saimerit/Leetcode-Sol/tree/main/2050-parallel-courses-iii/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/saimerit/Leetcode-Sol/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/saimerit/Leetcode-Sol/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/saimerit/Leetcode-Sol/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/saimerit/Leetcode-Sol/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/saimerit/Leetcode-Sol/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3898-find-the-degree-of-each-vertex](https://github.com/saimerit/Leetcode-Sol/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
@@ -1021,6 +1025,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/saimerit/Leetcode-Sol/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/saimerit/Leetcode-Sol/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/saimerit/Leetcode-Sol/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/saimerit/Leetcode-Sol/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/saimerit/Leetcode-Sol/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/saimerit/Leetcode-Sol/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/saimerit/Leetcode-Sol/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -1033,6 +1038,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/saimerit/Leetcode-Sol/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/saimerit/Leetcode-Sol/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/saimerit/Leetcode-Sol/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/saimerit/Leetcode-Sol/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/saimerit/Leetcode-Sol/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
@@ -1042,6 +1048,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1514-path-with-maximum-probability](https://github.com/saimerit/Leetcode-Sol/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/saimerit/Leetcode-Sol/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/saimerit/Leetcode-Sol/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/saimerit/Leetcode-Sol/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1350,4 +1357,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/saimerit/Leetcode-Sol/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## 0-1 BFS
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/saimerit/Leetcode-Sol/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 <!---LeetCode Topics End-->
