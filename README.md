@@ -159,6 +159,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3876-construct-uniform-parity-array-ii](https://github.com/saimerit/Leetcode-Sol/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/saimerit/Leetcode-Sol/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/saimerit/Leetcode-Sol/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3898-find-the-degree-of-each-vertex](https://github.com/saimerit/Leetcode-Sol/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/saimerit/Leetcode-Sol/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/saimerit/Leetcode-Sol/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/saimerit/Leetcode-Sol/tree/main/3934-smallest-unique-subarray/) | Hard |
@@ -393,6 +394,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/saimerit/Leetcode-Sol/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/saimerit/Leetcode-Sol/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/saimerit/Leetcode-Sol/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
+| [3898-find-the-degree-of-each-vertex](https://github.com/saimerit/Leetcode-Sol/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -615,6 +617,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2097-valid-arrangement-of-pairs](https://github.com/saimerit/Leetcode-Sol/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/saimerit/Leetcode-Sol/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/saimerit/Leetcode-Sol/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+| [3898-find-the-degree-of-each-vertex](https://github.com/saimerit/Leetcode-Sol/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/saimerit/Leetcode-Sol/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
